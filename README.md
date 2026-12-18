@@ -91,3 +91,9 @@ Email: ruminoreticulum@gmail.com ORCID: https://orcid.org/0000-0002-4643-0191
 - [dairyCattle](https://github.com/adatalab/dairyCattle): A tool for visualization and modeling the nutrient requirement of dairy cattle.
 - [CH4goat](https://github.com/adatalab/CH4goat): A artificial neural network models to predict the methane emission from goats.  
 - [colorhunt](https://github.com/adatalab/colorhunt): Hunt the color insight into the color palette.
+
+--------------
+## CHESS
+<!-- CHESS_RATING:START -->
+- ♟️ [Chess.com](https://www.chess.com/member/haonna) Rapid rating: updated daily by GitHub Actions
+<!-- CHESS_RATING:END -->
