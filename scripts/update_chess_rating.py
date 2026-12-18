@@ -33,26 +33,31 @@ def fetch_stats(username: str) -> dict:
         raise RuntimeError(f"Unable to retrieve valid data from {url}: {error}") from error
 
 
-def render_rating(username: str, stats: dict) -> str:
+def rapid_rating(username: str, stats: dict) -> int:
     rapid = stats.get("chess_rapid")
     rating = (rapid or {}).get("last", {}).get("rating")
-    if not isinstance(rating, int):
+    if type(rating) is not int:
         raise ValueError(f"No rapid rating found for Chess.com user '{username}'")
-    line = f"- ♟️ [Chess.com](https://www.chess.com/member/{username}) Rapid rating: **{rating}**"
-    best = rapid.get("best", {}).get("rating")
-    if isinstance(best, int):
-        line += f" (best {best})"
-    return f"{line}\n"
+    return rating
 
 
-def update_readme(readme: str, rating: str) -> str:
+def update_readme(readme: str, username: str, rating: int) -> str:
     if readme.count(START_MARKER) != 1 or readme.count(END_MARKER) != 1:
         raise ValueError("README.md must contain exactly one pair of chess rating markers")
     start = readme.index(START_MARKER) + len(START_MARKER)
     end = readme.index(END_MARKER)
     if start > end:
         raise ValueError("README.md chess rating markers are out of order")
-    return f"{readme[:start]}\n{rating}{readme[end:]}"
+    section = readme[start:end]
+    pattern = re.compile(
+        rf"(\[Rating\]\(https://www\.chess\.com/member/{re.escape(username)}\): \*\*)"
+        r"[0-9]+(\*\*)",
+        re.IGNORECASE,
+    )
+    updated, count = pattern.subn(lambda match: f"{match.group(1)}{rating}{match.group(2)}", section)
+    if count != 1:
+        raise ValueError("README.md must contain exactly one matching Chess.com rating")
+    return f"{readme[:start]}{updated}{readme[end:]}"
 
 
 def main() -> int:
@@ -65,9 +70,9 @@ def main() -> int:
         parser.error("--username must be a valid Chess.com username")
 
     try:
-        rating = render_rating(args.username, fetch_stats(args.username.lower()))
+        rating = rapid_rating(args.username, fetch_stats(args.username.lower()))
         original = args.readme.read_text(encoding="utf-8")
-        updated = update_readme(original, rating)
+        updated = update_readme(original, args.username, rating)
         if updated != original:
             args.readme.write_text(updated, encoding="utf-8")
             print(f"Updated {args.readme} from Chess.com.")
