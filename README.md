@@ -26,6 +26,7 @@ Email: ruminoreticulum@gmail.com ORCID: https://orcid.org/0000-0002-4643-0191
 <!-- This section is synchronized from the public ORCID record. -->
 
 ### First or corresponding author
+- **Na, Y.** and Y. Choi. 2026. A Simple Distance Method and an R Application to Screen Feed Ingredients with Similar Nutrient Composition. Animals 16(24): 3948. [DOI](https://doi.org/10.3390/ani16243948)
 - Choi Y., S. Lee, and **Y. Na**. 2021. Effects of a pineapple (Ananas comosus L.) cannery by-product on growth performance and carcass characteristics in finishing Hanwoo steers. Animal Bioscience 34(2): 233-242. [DOI](https://doi.org/10.5713/ajas.20.0234)
 - Choi Y., K. Park, S. Lee, and **Y. Na**. 2021. Determination of in situ degradation parameters and feeding level of pineapple (Ananas comosus L.) cannery by-product to Hanwoo steers. Animal Bioscience 34(1): 85-92. [DOI](https://doi.org/10.5713/ajas.20.0083)
 - **Na, Y.**, D. H. Li, Y. Choi, K. H. Kim, and S. R. Lee. 2018. Effects of feeding level on nutrient digestibility and enteric methane production in growing goats (Capra hircus hircus) and Sika deer (Cervus nippon hortulorum). Asian-Australasian Journal of Animal Sciences 31(8): 1238-1243. [DOI](https://doi.org/10.5713/ajas.17.0708)
