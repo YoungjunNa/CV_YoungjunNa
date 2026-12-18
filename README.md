@@ -1,8 +1,10 @@
 # Youngjun Na  
 **CEO** @Antller Inc.  
 3rd Floor, [291 Achasan-ro](https://maps.app.goo.gl/hJuDddkzDvMnyUC47), Gwangjin-gu, Seoul 05029. Republic of Korea  
-Email: ruminoreticulum@gmail.com ORCID: https://orcid.org/0000-0002-4643-0191
-  
+Email: ruminoreticulum@gmail.com ORCID: https://orcid.org/0000-0002-4643-0191   
+<!-- CHESS_RATING:START -->
+Amateur Chess Player ([Rating](https://www.chess.com/member/haonna): **1240**) Brazilian Jiu-Jitsu Practitioner <img src="assets/belt-white-0.svg" height="14" align="absmiddle">
+<!-- CHESS_RATING:END -->
 
 --------------
 
@@ -91,9 +93,3 @@ Email: ruminoreticulum@gmail.com ORCID: https://orcid.org/0000-0002-4643-0191
 - [dairyCattle](https://github.com/adatalab/dairyCattle): A tool for visualization and modeling the nutrient requirement of dairy cattle.
 - [CH4goat](https://github.com/adatalab/CH4goat): A artificial neural network models to predict the methane emission from goats.  
 - [colorhunt](https://github.com/adatalab/colorhunt): Hunt the color insight into the color palette.
-
---------------
-## CHESS
-<!-- CHESS_RATING:START -->
-- ♟️ [Chess.com](https://www.chess.com/member/haonna) Rapid rating: **1240** (best 1331)
-<!-- CHESS_RATING:END -->
