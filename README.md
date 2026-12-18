@@ -95,5 +95,5 @@ Email: ruminoreticulum@gmail.com ORCID: https://orcid.org/0000-0002-4643-0191
 --------------
 ## CHESS
 <!-- CHESS_RATING:START -->
-- ♟️ [Chess.com](https://www.chess.com/member/haonna) Rapid rating: updated daily by GitHub Actions
+- ♟️ [Chess.com](https://www.chess.com/member/haonna) Rapid rating: **1240** (best 1331)
 <!-- CHESS_RATING:END -->
